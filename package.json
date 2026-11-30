@@ -1,7 +1,7 @@
 {
   "name": "eslint-workflow-test",
   "private": true,
-  "version": "0.0.869",
+  "version": "0.0.870",
   "type": "module",
   "scripts": {
     "dev": "vite",
